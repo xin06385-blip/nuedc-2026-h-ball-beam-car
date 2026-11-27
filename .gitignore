@@ -1,0 +1,24 @@
+# ---- CCS / 编译输出 ----
+Debug/
+Release/
+*.o
+*.d
+*.out
+*.map
+*.hex
+*.opt
+*_linkInfo.xml
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- 编辑器 / 工具配置 ----
+.vscode/
+.codex/
+.clangd/
+
+# ---- 系统 ----
+Thumbs.db
+.DS_Store

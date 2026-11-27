@@ -1,0 +1,7 @@
+# 统一按文本自动处理换行，二进制文件显式声明
+* text=auto
+
+*.png    binary
+*.kmodel binary
+*.ccxml  text
+*.syscfg text
